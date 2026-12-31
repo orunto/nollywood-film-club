@@ -6,7 +6,7 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
                 <span className="text-lg font-semibold">The Nollywood Film Club <sub>hosted by <a href='https://linktr.ee/irokocritic' className="underline">Iroko Critic</a></sub></span>
                 <span className="text-xs font-light">One film a week. The good, the bad, the pushback.</span>
-                <span className="text-xs font-light">Copyright © ${date.getFullYear()}. All rights reserved.</span>
+                <span className="text-xs font-light">Copyright © {date.getFullYear()}. All rights reserved.</span>
                 <span className="text-xs font-light">Open source project maintained by <a href='https://orunto.dev' className="underline text-green-600">orunto.dev</a></span>
             </div>
 
